@@ -1,0 +1,96 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: #111;   /* black */
+  color: #e0e0e0;     /* light grey text */
+  line-height: 1.6;
+}
+
+/* Header */
+.site-header {
+  background: #1a1a1a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  border-bottom: 1px solid #333;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand {
+  font-size: 1.8rem;
+  color: #f5f5f5;
+}
+
+.nav a {
+  color: #ccc;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: #fff;
+}
+
+/* Main container */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #f0f0f0;
+}
+
+.hero .lead {
+  font-size: 1.1rem;
+  color: #bbb;
+}
+
+/* Intro section */
+.intro {
+  margin-top: 40px;
+}
+
+.slide {
+  opacity: 0;
+  transform: translateX(-30px);
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  animation: fadeSlideIn 1s forwards;
+}
+
+.slide strong {
+  color: #fff;
+}
+
+/* Animation delay */
+.slide[data-delay="0"] { animation-delay: 0s; }
+.slide[data-delay="150"] { animation-delay: 0.15s; }
+.slide[data-delay="300"] { animation-delay: 0.3s; }
+
+@keyframes fadeSlideIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

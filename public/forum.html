@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Code Dump — Forum</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="brand">Code Dump</h1>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="forum.html">Forum</a>
+      <a href="learn.html">Learn</a>
+    </nav>
+  </header>
+
+  <main class="container forum-page">
+    <h2>Share Your Code (anonymous)</h2>
+
+    <form id="postForm">
+      <label for="codeInput">Paste your code here</label>
+      <textarea id="codeInput" name="code" placeholder="e.g. &lt;h1&gt;Hello&lt;/h1&gt;" required></textarea>
+      <div class="actions">
+        <button type="submit">Post</button>
+        <button type="button" id="clearBtn">(dev) Clear all posts</button>
+      </div>
+    </form>
+
+    <h3>Recent Posts</h3>
+    <div id="posts"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
